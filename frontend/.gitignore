@@ -1,0 +1,6 @@
+.env.example
+.env.local
+node_modules/
+.DS_Store
+.git/
+.gitignore

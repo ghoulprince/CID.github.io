@@ -1,0 +1,53 @@
+{
+  "name": "cid-gtf-portal",
+  "version": "1.0.0",
+  "description": "CID/GTF Investigation Portal",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "axios": "^1.3.2",
+    "@reduxjs/toolkit": "^1.9.1",
+    "react-redux": "^8.0.5",
+    "date-fns": "^2.29.3",
+    "react-leaflet": "^4.2.1",
+    "leaflet": "^1.9.3",
+    "react-toastify": "^9.1.1",
+    "react-hook-form": "^7.42.0",
+    "recharts": "^2.5.0",
+    "zustand": "^4.3.2"
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/jest-dom": "^5.16.5",
+    "eslint": "^8.32.0",
+    "prettier": "^2.8.2"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "lint": "eslint src/**/*.{js,jsx}",
+    "format": "prettier --write src/**/*.{js,jsx,css}"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
